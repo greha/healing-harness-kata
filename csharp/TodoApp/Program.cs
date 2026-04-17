@@ -23,8 +23,10 @@ class Program
                 case "add":
                     Console.Write("Title: ");
                     var title = Console.ReadLine();
+                    if (title == null) break;
                     Console.Write("Description: ");
                     var description = Console.ReadLine();
+                    if (description == null) break;
                     service.AddItem(title, description, 1);
                     Console.WriteLine("Item added!");
                     break;
